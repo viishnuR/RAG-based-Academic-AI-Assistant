@@ -5,13 +5,6 @@ A modern **Retrieval-Augmented Generation (RAG)** chatbot that provides accurate
 This project demonstrates how to build an intelligent AI assistant using **Python**, **Streamlit**, **FAISS**, **LangChain**, and **Sentence Transformers**.
 
 ---
-
-## 📸 Preview
-
-> Add screenshots of your application here.
-
----
-
 ## ✨ Features
 
 - 🤖 AI-powered Academic Assistant
