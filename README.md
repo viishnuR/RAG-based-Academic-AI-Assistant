@@ -257,8 +257,3 @@ Your support helps improve the project and motivates future development.
 ---
 
 ### Built with ❤️ using Python, Streamlit, LangChain, FAISS, and Large Language Models.
----## ⭐ Support
-
-If you found this project useful, please consider giving it a ⭐ on GitHub.
-
-Thank you for visiting the repository!
