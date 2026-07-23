@@ -96,7 +96,7 @@ RAG-Academic-AI-Assistant/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/RAG-Academic-AI-Assistant.git
+git clone https://github.com/viishnuR/RAG-Academic-AI-Assistant.git
 ```
 
 ### 2. Navigate to the Project
