@@ -1,6 +1,0 @@
-
-{
-  "model": "moonshotai/kimi-k2-instruct-0905",
-  "base_url": "https://api.groq.com/openai/v1",
-  "max_tokens": 16384
-}
