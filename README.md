@@ -253,6 +253,7 @@ Your support helps improve the project and motivates future development.
 **Vishnu R**
 
 - GitHub: https://github.com/viishnuR
+- LinkedIn: www.linkedin.com/in/vishnu-r14200407
 
 ---
 
